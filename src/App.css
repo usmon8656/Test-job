@@ -1,0 +1,184 @@
+body {
+  font-family: sans-serif;
+  background-color: whitesmoke;
+  margin: 0;
+  padding: 0;
+  transition: 0.3s;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.search {
+  width: 50%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 15px;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  background-color: white;
+}
+
+.search input {
+  flex: 1;
+  font-size: 18px;
+  border: none;
+  outline: none;
+  background: none;
+}
+
+.search .search_icon {
+  width: 25px;
+  height: 25px;
+}
+
+
+button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 8px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.cards {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  width: 49%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  padding: 15px;
+  background-color: white;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.info span {
+  color: gray;
+  font-weight: 300;
+}
+
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.icons .edit,
+.icons .delete {
+  width: 22px;
+  height: 22px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.icons .edit:hover {
+  color: #007bff;
+}
+
+.icons .delete:hover {
+  color: red;
+}
+
+.modal {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+  background-color: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.modal input {
+  font-size: 18px;
+  padding: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+  width: 50%;
+  outline: none;
+}
+
+/* ========== DARK MODE ========== */
+.dark-mode {
+  background-color: #121212;
+  color: white;
+}
+
+.dark-mode .card,
+.dark-mode .search,
+.dark-mode .modal {
+  background-color: #1e1e1e;
+  color: white;
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.dark-mode button {
+  background-color: #007bff;
+  color: white;
+}
+
+.dark-mode button:hover {
+  background-color: #0056b3;
+}
+
+
+@media (max-width: 768px) {
+  .card {
+    width: 100%;
+  }
+
+  .modal input {
+    width: 90%;
+  }
+
+  .search {
+    width: 100%;
+  }
+
+  header {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
